@@ -1,0 +1,16 @@
+# OSX
+.DS_Store
+
+# Airflow
+logs/
+dags/tmp/
+dags/files/
+__pycache__/
+*.pyc
+.airflow/
+
+# env
+.env
+
+# Docker
+*.log

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Apple",
+    "price": 120,
+    "with_vat": 134
+  },
+  {
+    "id": 2,
+    "name": "Orange",
+    "price": 90,
+    "with_vat": 101
+  },
+  {
+    "id": 3,
+    "name": "Banana",
+    "price": 75,
+    "with_vat": 84
+  }
+]
